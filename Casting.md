@@ -1,3 +1,10 @@
+Casting plays the song on a Google Cast device on the network, a Chromecast,
+a Nest speaker or a television with Cast built in, instead of through this
+machine's own sound output. The terminal stays the player: the screens keep
+running and the keys keep working, and the sound comes out of the device.
+Paula finds the devices itself, over mDNS, and serves them the sound over
+HTTP, with no Cast library in between.
+
 Press `c` in the player, or click `cast` in the footer, and Paula lists this
 machine and every Google Cast device on the network. Choose one and the song
 moves there without stopping; choose this machine to bring it back.

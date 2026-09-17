@@ -5,6 +5,8 @@ archives is described in the
 
 - [[Audio output]]: how the native executable and the jar play sound, the
   backends and the flags, recording, and playing over ssh.
+- [[Casting]]: playing on a Google Cast device on the network, the lag it
+  runs behind, and the port and firewall between the two.
 - [[Formats]]: every format Paula Escobar plays, machine by machine, with its
   extensions and what plays it, and the archives it opens.
 - [[Licenses]]: Paula Escobar's own licence, and the libraries and projects it

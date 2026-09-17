@@ -5,5 +5,7 @@ archives is described in the
 
 - [[Formats]]: every format Paula Escobar plays, machine by machine, with its
   extensions and what plays it, and the archives it opens.
+- [[Audio output]]: how the native executable and the jar play sound, the
+  backends and the flags, recording, and playing over ssh.
 - [[Licenses]]: Paula Escobar's own licence, and the libraries and projects it
   is built on, with the terms each comes under.

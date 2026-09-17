@@ -9,5 +9,6 @@ archives is described in the
   runs behind, and the port and firewall between the two.
 - [[Formats]]: every format Paula Escobar plays, machine by machine, with its
   extensions and what plays it, and the archives it opens.
+- [[Keys]]: the keys of the player and the browser, and what the mouse does.
 - [[Licenses]]: Paula Escobar's own licence, and the libraries and projects it
   is built on, with the terms each comes under.

@@ -11,6 +11,8 @@
 | `b`     | switch to the browser   |
 | `v`     | next visualiser         |
 | `c`     | cast to a device        |
+| `f`     | add or remove the playing song from your favourites |
+| `t`     | switch to the next format of the release |
 | `?`     | show the keys           |
 | `q`     | quit                    |
 
@@ -28,6 +30,8 @@ and a shift-click or double click leaves that channel sounding alone.
 | `tab`               | switch between the parties and the charts |
 | `enter` `→`         | open the line, or play an entry          |
 | `m`                 | more by the musician                     |
+| `f`                 | add or remove the entry under the cursor from your favourites |
+| `t`                 | switch the playing song to its next format |
 | `backspace` `←` `esc` | go back one level (`esc` at the top quits) |
 | `b`                 | switch to the player                     |
 | `r`                 | fetch this list and its logo afresh      |

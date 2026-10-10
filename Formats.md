@@ -158,3 +158,14 @@ played.
 
 Amiga ADF and DMS disk images and ARJ and ACE archives are known but not
 read; the browser marks a release that comes as one `(no reader)`.
+
+A release can hold several playable versions of one tune, a tape, a tracker
+module and a recording of them. The tape or module plays first and a recording
+last. Once the release is downloaded, the details box lists the formats, for
+example `TAP/[XM]/MP3`, with the one playing in brackets, and the browser row
+carries the same tag on a terminal 80 columns wide or more. `t` switches the
+playing song to the next format, from the start, from the player or the
+browser. The choice is kept for the entry in
+`~/.local/share/paula/preferred-formats.json` and plays first the next time. A
+format that will not play is left out of the cycle for the rest of the
+session. A release with one format shows no tag, and `t` says so.

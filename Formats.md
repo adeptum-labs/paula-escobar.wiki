@@ -102,12 +102,26 @@ interrupt, and plays on the emulated chip the ZX Spectrum formats share.
 | Pro Tracker 3 and Vortex Tracker II modules | `.pt3` |
 | Pro Sound Creator modules | `.psc` |
 | AY register recordings | `.psg` `.vtx` |
+| Tapes with a beeper or AY music engine | `.tap` |
 
 The four trackers have replayers written for Paula after those of
 [ZXTune](https://github.com/vitamin-caig/zxtune), sounding through an
 AY-3-8910 emulated after [ayumi](https://github.com/true-grue/ayumi). A
 recording is what a tune wrote to the chip, taken down at each interrupt
 rather than kept as patterns, and plays on the same chip.
+
+A tape holds a program, not a tune, so Paula runs it: the tape's BASIC loader
+is read for the machine code it starts, and that code runs on an emulated
+48K or 128K Spectrum (a Z80 after [JSpeccy](https://github.com/jsanchezv/Z80Core),
+with the ULA's memory and port delays) while the speaker and the AY are
+recorded. This plays the beeper tunes of the 1-bit compos and the AY players
+that run on their own interrupt. The machine has no ROM: the ROM area holds a
+stub that answers the interrupt and noise for the engines that read it as
+data, and a program that calls a ROM routine ends there. A tape that loops
+or fades out plays to a three-minute limit or until it falls silent for three
+seconds. A player that BASIC calls once a frame (`RANDOMIZE USR` with
+`PAUSE 1` in a loop) is not played, since Paula does not run BASIC, and
+`.tzx` tapes and snapshots are not read.
 
 ## Any machine
 

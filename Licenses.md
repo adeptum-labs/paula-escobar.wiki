@@ -12,6 +12,11 @@ and the terms it comes under.
   Public License, version 3.
 - **ASAP** is copyright Piotr Fusik and licensed under the GNU General Public
   License, version 2 or later, used here under version 3.
+- **Z80Core**, the Z80 processor of JSpeccy, is copyright José Luis Sánchez
+  and licensed under the GNU General Public License, version 3. It is
+  included unchanged and runs the programs on ZX Spectrum tapes; its licence
+  is reproduced in
+  [Z80CORE-LICENSE.txt](https://github.com/adeptum-labs/paula-escobar/blob/master/Z80CORE-LICENSE.txt).
 - **LHA archives** are read with the LHA Library for Java, copyright Michel
   Ishizuka, distributed under the BSD 2-Clause License reproduced in
   [lib/JLHA-LICENSE.txt](https://github.com/adeptum-labs/paula-escobar/blob/master/lib/JLHA-LICENSE.txt).
@@ -75,3 +80,8 @@ and the terms it comes under.
   comes from [font8x8](https://github.com/dhepper/font8x8) by Daniel Hepper,
   after Marcel Sondaar, placed in the public domain;
   `tools/generate-code-page-font` puts its glyphs in code page order.
+- **Z80 test data:** the tests check the processor against the opcode tests
+  of the [Fuse](https://fuse-emulator.sourceforge.net) emulator, copyright
+  Philip Kendall and others, licensed under the GNU General Public License,
+  version 2 or later. The speaker's output levels on a ZX Spectrum tape follow
+  Fuse's.
